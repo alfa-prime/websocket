@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Crypto Dashboard</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+</head>
+<body>
+    <h1>Crypto Dashboard & Chat</h1>
+
+    <!-- Секция цен -->
+    <div style="background: #1e242c; padding: 20px; border-radius: 8px;">
+        <h3>Курсы валют:</h3>
+        <p>BTC: <span id="btcPrice">---</span> USD</p>
+        <button id="subBtn">Подписаться на BTC</button>
+    </div>
+
+    <hr>
+
+    <!-- Секция чата -->
+    <input type="text" id="usernameInput" placeholder="Твое имя..." />
+    <input type="text" id="messageInput" placeholder="Сообщение чата...">
+    <button id="sendBtn">Отправить в чат</button>
+
+    <ul id="messages"></ul>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
